@@ -15,7 +15,7 @@ That cost alone causes lots of people to avoid Redux if they can. And it is cert
 
 The debate is so strong that Redux's [second section of their documentation](https://redux.js.org/faq/general) helps you determine whether you really need them.
 
-Ihsan is up for change when React Hooks and Contexts have matured beyond the state of it at the moment of writing. For example, there's no visualization tool like Redux's Devtools available, and that becomes essential during development when you have an application complicated enough to need a solution like Redux.
+Ihsan is up for change when React Hooks and Contexts have matured beyond the state it is at the moment of writing this. For example, there's no visualization tool like Redux's Devtools available, and that becomes essential during development when you have an application complicated enough to need a solution like Redux.
 
 And these debates don't seem to consider the power that Saga adds to Redux. 
 - When you need to manage reactions based on multiple states changing at different times. 
